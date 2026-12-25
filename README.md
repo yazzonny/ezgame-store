@@ -1,15 +1,38 @@
 # EZGAME Store
 
-متجر عربي لبيع فيبوكس وحزم فورتنايت، مع لوحة تحكم للمنتجات والطلبات والأقسام والبنرات.
-
-## الملفات
-- `index.html`: هيكل المتجر ولوحة التحكم
-- `style.css`: التصميم
-- `app.js`: منطق المتجر واللوحة
-- `logo.webp` و`mark.webp`: الشعار
-
-## التشغيل
-الموقع يعمل كـ Artifact على claude.ai، ويعتمد على خدماته (`claude.use`) لحفظ البيانات ومعرفة المستخدم ورفع الملفات.
-خارج claude.ai، مثل GitHub Pages، لا تعمل المنتجات والطلبات ولوحة التحكم إلا بعد ربط الموقع بقاعدة بيانات وتسجيل دخول خاصين به.
+متجر عربي لبيع فيبوكس وحزم فورتنايت، مع لوحة تحكم للمنتجات والطلبات والأقسام والبنرات. يعمل على Firebase بالخطة المجانية (Spark).
 
 المتجر مستقل وغير تابع لشركة Epic Games.
+
+## الربط بـ Firebase
+1. أنشئ مشروعًا من [console.firebase.google.com](https://console.firebase.google.com).
+2. افتح **Firestore Database** واضغط Create database، واختر Production mode.
+3. افتح **Authentication** ثم Sign-in method، وفعّل **Email/Password** و**Anonymous**.
+4. من Authentication ثم Users، أضف حساب الأدمن ببريد وكلمة سر قوية، وانسخ **User UID**.
+5. من Firestore أنشئ collection باسم `admins`، وداخله مستند يكون **Document ID** فيه هو الـ UID. أضف أي حقل، مثل `on` بقيمة `true`.
+6. من Project settings أضف تطبيق **Web**، وانسخ قيم `firebaseConfig` إلى `public/firebase-config.js`.
+
+## النشر
+من [Google Cloud Shell](https://shell.cloud.google.com) أو جهازك، وضع معرّف مشروعك مكان `PROJECT_ID`:
+
+```bash
+git clone https://github.com/yazzonny/ezgame-store && cd ezgame-store
+```
+```bash
+npx firebase-tools login --no-localhost
+```
+```bash
+npx firebase-tools deploy --only hosting,firestore:rules --project PROJECT_ID
+```
+
+لا تشغّل المتجر قبل نشر `firestore.rules`، فهي التي تحمي الطلبات والأكواد. لوحة التحكم على الرابط `/#admin`.
+
+## ملاحظات
+- الصور والفيديو تحفظ داخل Firestore، وأقصى حجم للفيديو 6 ميجابايت.
+- الزبون يدخل تلقائيًا بحساب مجهول مربوط بمتصفحه. إذا مسح بيانات المتصفح لا تظهر له طلباته السابقة، وتبقى عند الأدمن.
+- السعر يرسله متصفح الزبون. اللوحة تنبهك إذا اختلف عن سعر المتجر، فراجع المبلغ قبل التسليم.
+
+## الملفات
+- `public/`: الموقع. `firebase.js` ملف مبني، لا تعدله مباشرة.
+- `src/firebase.js`: طبقة الربط. بعد تعديلها: `npm install` ثم `npm run build`.
+- `firestore.rules`: قواعد الحماية.
