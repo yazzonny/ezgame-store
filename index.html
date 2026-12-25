@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EZGAME متجر</title>
+<meta name="claude:search" content="متجر EZGAME لفورتنايت: بطاقات فيبوكس فورتنايت وحزم بألوان الشعار الأزرق والفضي والكحلي. يتصفح الزبون ويختار الفئة والمنصة ويطلب ويتابع طلبه، وفي أعلاه بنرات بفيديو أو صور، وللأدمن لوحة تحكم بتسجيل دخول يضيف منها المنتجات والأقسام ويعدلها ويحذفها ويدير الطلبات. Arabic Fortnite V-Bucks and bundles storefront with product pages, cart, order tracking and a password-protected admin panel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="shop">
+  <header class="top"><div class="wrap">
+    <a class="brand" href="#store" aria-label="EZGAME الرئيسية"><img src="mark.webp" alt="EZGAME" width="96" height="47"></a>
+    <label class="find"><span data-ic="search"></span><input id="q" type="search" placeholder="ابحث عن فيبوكس أو حزمة" aria-label="بحث في المنتجات"></label>
+    <nav>
+      <a href="#orders" data-v="orders"><span data-ic="list"></span><b>طلباتي</b></a>
+      <a href="#admin" id="admLink" hidden><span data-ic="grid"></span><b>لوحة التحكم</b></a>
+      <button id="openCart" data-act="cart"><span data-ic="cart"></span><b>السلة</b><i id="cartN" hidden></i></button>
+    </nav>
+  </div></header>
+  <p class="note-bar" id="notice" role="status" hidden></p>
+  <main>
+    <div id="v-store">
+      <h1 class="sr">EZGAME، متجر فيبوكس وحزم فورتنايت</h1>
+      <section class="hero" id="hero" aria-label="البنرات"><div class="slides" id="slides"></div>
+        <div class="hctl wrap" id="hctl" hidden><button data-act="h-go" data-d="-1" aria-label="البنر السابق"><span data-ic="right"></span></button><div id="dots"></div><button data-act="h-go" data-d="1" aria-label="البنر التالي"><span data-ic="left"></span></button><button data-act="h-pause" id="hPause" aria-label="إيقاف الحركة"></button></div>
+      </section>
+      <div class="wrap"><div class="cats" id="cats"></div></div>
+      <section class="wrap" id="offers" hidden>
+        <div class="sec-h"><h2>عروض عليها خصم</h2><div class="arrows" id="arr"><button data-act="rail" data-d="1" aria-label="السابق"><span data-ic="right"></span></button><button data-act="rail" data-d="-1" aria-label="التالي"><span data-ic="left"></span></button></div></div>
+        <div class="rail" id="rail" tabindex="0" aria-label="منتجات مخفضة"></div>
+      </section>
+      <section class="wrap" id="products">
+        <div class="sec-h"><h2 id="gridT">كل المنتجات</h2><span id="gridN" class="dim"></span></div>
+        <div class="filters">
+          <select id="fReg" aria-label="المنصة"></select>
+          <select id="fSort" aria-label="الترتيب"><option value="new">الأحدث</option><option value="low">السعر: الأقل أولًا</option><option value="high">السعر: الأعلى أولًا</option><option value="off">الأكثر خصمًا</option></select>
+          <label class="check"><input type="checkbox" id="fStock">المتوفر فقط</label>
+          <button class="link" id="fClear" data-act="clear" hidden>مسح الفلاتر</button>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+      <section class="how"><div class="wrap">
+        <h2>من الطلب إلى اللعبة</h2>
+        <ol>
+          <li><h3>اختر المنتج</h3><p>حدد كمية الفيبوكس أو الحزمة، وتأكد من المنصة.</p></li>
+          <li><h3>أرسل الطلب</h3><p>اكتب وسيلة تواصلك واختر طريقة الدفع.</p></li>
+          <li><h3>أكد الدفع</h3><p>ادفع حسب التعليمات التي تظهر مع رقم طلبك.</p></li>
+          <li><h3>استلم طلبك</h3><p>الكود يظهر في صفحة طلباتي، والهدية تصلك داخل اللعبة.</p></li>
+        </ol>
+      </div></section>
+      <section class="wrap faq">
+        <h2>أسئلة قبل الشراء</h2>
+        <div>
+          <details open><summary>هل تحتاجون كلمة مرور حسابي؟</summary><p>لا. الكود تستردّه بنفسك، والهدية تحتاج اسم حسابك في Epic فقط. لا ترسل كلمة المرور أو رمز التحقق لأي أحد.</p></details>
+          <details><summary>كيف أسترد كود الفيبوكس؟</summary><p>افتح fortnite.com/vbuckscard وسجّل الدخول بحسابك في Epic، ثم اكتب الكود واختر منصتك وأكد.</p></details>
+          <details><summary>كيف تصلني الهدايا؟</summary><p>العناصر المعروضة كهدية تُرسل من متجر اللعبة إلى حسابك. تشترط Epic أن نكون أصدقاء منذ يومين على الأقل، ولا يمكن إرسال الفيبوكس نفسه كهدية.</p></details>
+          <details><summary>متى يصلني الطلب؟</summary><p>بعد أن يؤكد المتجر استلام الدفع. تتغير الحالة في صفحة طلباتي، والهدايا تنتظر اكتمال مدة الصداقة.</p></details>
+        </div>
+      </section>
+    </div>
+    <div id="v-product" class="wrap page" hidden></div>
+    <div id="v-orders" class="wrap page narrow" hidden><h1>طلباتي</h1><p class="dim">حالة كل طلب، والأكواد بعد التسليم.</p><div id="mine"></div></div>
+  </main>
+  <footer><div class="wrap"><img src="mark.webp" alt="" width="96" height="47"><nav id="footCats"></nav><p id="footC"></p><p class="legal">متجر مستقل، غير تابع لشركة Epic Games ولا معتمد منها. Fortnite وV-Bucks علامات تجارية لشركة Epic Games.</p></div></footer>
+</div>
+
+<div id="admin" hidden>
+  <aside>
+    <a class="brand" href="#store" aria-label="فتح المتجر"><img src="mark.webp" alt="EZGAME" width="96" height="47"></a>
+    <nav id="tabs">
+      <a href="#admin" data-t="products"><span data-ic="box"></span>المنتجات</a>
+      <a href="#admin-orders" data-t="orders"><span data-ic="list"></span>الطلبات<i id="pend" hidden></i></a>
+      <a href="#admin-banners" data-t="banners"><span data-ic="film"></span>البنرات</a>
+      <a href="#admin-cats" data-t="cats"><span data-ic="tag"></span>الأقسام</a>
+      <a href="#admin-stats" data-t="stats"><span data-ic="chart"></span>المبيعات</a>
+      <a href="#admin-setup" data-t="setup"><span data-ic="gear"></span>الإعدادات</a>
+    </nav>
+    <a class="back" href="#store"><span data-ic="right"></span>عرض المتجر</a>
+    <button class="back quit" data-act="logout"><span data-ic="x"></span>تسجيل الخروج</button>
+  </aside>
+  <main>
+    <div id="lock" class="blank"></div>
+    <div id="desk" hidden>
+      <section id="t-products">
+        <div class="desk-h"><h1>المنتجات</h1><button class="btn" data-act="new"><span data-ic="plus"></span>إضافة منتج</button></div>
+        <div class="kpis" id="kpis"></div>
+        <div class="row quick"><span class="dim">إضافة سريعة</span><button class="btn ghost" data-act="tpl" data-k="vb"><span data-ic="coin"></span>بطاقة فيبوكس</button><button class="btn ghost" data-act="tpl" data-k="pack"><span data-ic="chest"></span>حزمة</button><button class="btn ghost" data-act="tpl" data-k="gift"><span data-ic="gift"></span>هدية من المتجر</button></div>
+        <div class="tools">
+          <label class="find"><span data-ic="search"></span><input id="aq" type="search" placeholder="ابحث باسم المنتج" aria-label="بحث في منتجات اللوحة"></label>
+          <select id="aCat" aria-label="القسم"></select>
+          <select id="aSt" aria-label="الحالة"><option value="">كل الحالات</option><option value="on">معروض</option><option value="off">مخفي</option><option value="low">كمية قليلة</option><option value="out">نفد</option></select>
+        </div>
+        <div class="bulk" id="bulk" hidden><b id="bulkN"></b><button data-act="b-on">عرض</button><button data-act="b-off">إخفاء</button><span><input id="bPct" type="number" inputmode="numeric" placeholder="10-" aria-label="نسبة تغيير السعر"><button data-act="b-pct">تغيير السعر %</button></span><button class="danger" data-act="b-del">حذف</button><button data-act="b-none">إلغاء التحديد</button></div>
+        <div id="pList"></div>
+      </section>
+      <section id="t-orders" hidden>
+        <div class="desk-h"><h1>الطلبات</h1></div>
+        <div class="tools"><label class="find"><span data-ic="search"></span><input id="oq" type="search" placeholder="رقم الطلب أو اسم العميل" aria-label="بحث في الطلبات"></label><select id="oSt" aria-label="حالة الطلب"></select></div>
+        <div id="oList"></div>
+      </section>
+      <section id="t-banners" hidden>
+        <div class="desk-h"><h1>البنرات</h1><button class="btn" data-act="n-new"><span data-ic="plus"></span>إضافة بنر</button></div>
+        <p class="dim" style="margin-bottom:14px">تظهر في أعلى المتجر وتتبدل تلقائيًا. الخلفية فيديو أو صورة أو حركة جاهزة.</p>
+        <div id="nList"></div>
+      </section>
+      <section id="t-cats" hidden>
+        <div class="desk-h"><h1>الأقسام</h1></div>
+        <form class="tools" id="catF"><input id="cNew" maxlength="30" required placeholder="اسم القسم الجديد" aria-label="اسم القسم الجديد"><select id="cIcon" aria-label="أيقونة القسم"></select><button class="btn"><span data-ic="plus"></span>إضافة قسم</button></form>
+        <div id="cList"></div>
+      </section>
+      <section id="t-stats" hidden>
+        <div class="desk-h"><h1>المبيعات</h1></div>
+        <div id="stats"></div>
+      </section>
+      <section id="t-setup" hidden>
+        <div class="desk-h"><h1>الإعدادات</h1></div>
+        <form id="setF" class="form">
+          <div class="two"><label>العملة<input id="sCur" maxlength="8" required></label><label>وسيلة التواصل<input id="sContact" maxlength="80" placeholder="واتساب أو بريد"></label></div>
+          <label>اسم حساب المتجر في Epic <small>يظهر للزبون في منتجات الهدايا ليضيفك صديقًا.</small><input id="sEpic" maxlength="40" dir="auto"></label>
+          <fieldset><legend>طرق الدفع</legend><p class="dim">يختار الزبون واحدة منها، وتظهر له التعليمات بعد إرسال الطلب.</p><div id="payRows"></div><button type="button" class="btn ghost" data-act="pay-add"><span data-ic="plus"></span>إضافة طريقة دفع</button></fieldset>
+          <button class="btn">حفظ الإعدادات</button>
+        </form>
+        <form id="passF" class="form"><fieldset><legend>بيانات دخول اللوحة</legend>
+          <div class="two"><label>اسم المستخدم<input id="kUser" maxlength="40" dir="ltr" autocomplete="username"></label><label>كلمة السر الحالية<input id="kOld" type="password" dir="ltr" required autocomplete="current-password"></label></div>
+          <div class="two"><label>كلمة السر الجديدة<input id="kNew" type="password" dir="ltr" required autocomplete="new-password"></label><label>تأكيد كلمة السر<input id="kNew2" type="password" dir="ltr" required autocomplete="new-password"></label></div>
+          <span class="err" id="kErr" role="alert"></span><button class="btn">تغيير بيانات الدخول</button></fieldset></form>
+      </section>
+    </div>
+  </main>
+</div>
+
+<dialog id="dCart" class="side"></dialog>
+<dialog id="dCheck" class="mid"></dialog>
+<dialog id="dEdit" class="side wide"></dialog>
+<dialog id="dBan" class="side wide"></dialog>
+<dialog id="dOrder" class="side"></dialog>
+<div id="toast" popover="manual" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
