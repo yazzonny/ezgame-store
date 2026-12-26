@@ -13,7 +13,7 @@
 6. من Project settings أضف تطبيق **Web**، وانسخ قيم `firebaseConfig` إلى `public/firebase-config.js`.
 
 ## النشر
-من [Google Cloud Shell](https://shell.cloud.google.com) أو جهازك، وضع معرّف مشروعك مكان `PROJECT_ID`:
+من [Google Cloud Shell](https://shell.cloud.google.com) أو جهازك. معرّف المشروع محفوظ في `.firebaserc`:
 
 ```bash
 git clone https://github.com/yazzonny/ezgame-store && cd ezgame-store
@@ -22,7 +22,7 @@ git clone https://github.com/yazzonny/ezgame-store && cd ezgame-store
 npx firebase-tools login --no-localhost
 ```
 ```bash
-npx firebase-tools deploy --only hosting,firestore:rules --project PROJECT_ID
+npx firebase-tools deploy --only hosting,firestore:rules
 ```
 
 لا تشغّل المتجر قبل نشر `firestore.rules`، فهي التي تحمي الطلبات والأكواد. لوحة التحكم على الرابط `/#admin`.
