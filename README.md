@@ -35,5 +35,6 @@ npx firebase-tools deploy --only hosting,firestore:rules --project PROJECT_ID
 ## الملفات
 - `public/`: الموقع. `firebase.js` ملف مبني، لا تعدله مباشرة.
 - `src/firebase.js`: طبقة الربط. بعد تعديلها: `npm install` ثم `npm run build`.
+- `public/i18n.js`: ترجمة الموقع واللوحة للإنجليزية. النص العربي هو المفتاح. ترجمة المنتجات والبنرات والأقسام وطرق الدفع تُكتب من لوحة التحكم.
 - `src/3d/`: المجسمات والمشاهد السعودية (three.js). `npm run build:3d` يبني `public/scene3d.js`، و`npm run bake` يعيد توليد صور `public/3d` ويحتاج Playwright.
 - `firestore.rules`: قواعد الحماية.

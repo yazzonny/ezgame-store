@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EZGAME متجر</title>
-<meta name="claude:search" content="متجر EZGAME لفورتنايت: بطاقات فيبوكس فورتنايت وحزم بمشاهد ثلاثية الأبعاد مستوحاة من السعودية (الرياض والدرعية والحِجر) وبألوان الشعار الأزرق والفضي والكحلي. يتصفح الزبون ويختار الفئة والمنصة ويطلب ويتابع طلبه، وفي أعلاه بنرات بفيديو أو صور، وللأدمن لوحة تحكم بتسجيل دخول يضيف منها المنتجات والأقسام ويعدلها ويحذفها ويدير الطلبات. Arabic Fortnite V-Bucks and bundles storefront with product pages, cart, order tracking and a password-protected admin panel.">
+<meta name="claude:search" content="متجر EZGAME لفورتنايت: بطاقات فيبوكس فورتنايت وحزم بمشاهد ثلاثية الأبعاد مستوحاة من السعودية (الرياض والدرعية والحِجر) وبألوان الشعار الأزرق والفضي والكحلي. يتصفح الزبون ويختار الفئة والمنصة ويطلب ويتابع طلبه، وفي أعلاه بنرات بفيديو أو صور، وللأدمن لوحة تحكم بتسجيل دخول يضيف منها المنتجات والأقسام ويعدلها ويحذفها ويدير الطلبات. الموقع واللوحة بالعربية والإنجليزية. Arabic and English Fortnite V-Bucks and bundles storefront with product pages, cart, order tracking and a password-protected admin panel.">
+<script src="i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -17,6 +18,7 @@
     <nav>
       <a href="#orders" data-v="orders"><span data-ic="list"></span><b>طلباتي</b></a>
       <a href="#admin" id="admLink" hidden><span data-ic="grid"></span><b>لوحة التحكم</b></a>
+      <button class="lang" data-act="lang" lang="en" aria-label="English / العربية"><b class="to-en">EN</b><b class="to-ar">عربي</b></button>
       <button id="openCart" data-act="cart"><span data-ic="cart"></span><b>السلة</b><i id="cartN" hidden></i></button>
     </nav>
   </div></header>
@@ -79,6 +81,7 @@
       <a href="#admin-setup" data-t="setup"><span data-ic="gear"></span>الإعدادات</a>
     </nav>
     <a class="back" href="#store"><span data-ic="right"></span>عرض المتجر</a>
+    <button class="back lang" data-act="lang"><b class="to-en">English</b><b class="to-ar">العربية</b></button>
     <button class="back quit" data-act="logout"><span data-ic="x"></span>تسجيل الخروج</button>
   </aside>
   <main>

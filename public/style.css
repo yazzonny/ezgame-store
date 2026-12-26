@@ -260,3 +260,18 @@ input,select,textarea{box-shadow:inset 0 3px 6px #0006}input[type=checkbox],inpu
 .blank h1{color:var(--ink)}
 @media(max-width:860px) and (min-height:521px){.slide.on3{background:#04153a}.slide .fx.s3{bottom:auto;height:min(100%,143vw)}.on3 .bg::after{background:linear-gradient(to top,#04153a 32%,#04153a00 62%)}}
 @media(max-width:380px) and (min-height:521px){.on3 .wrap{min-height:620px}.on3 h2{font-size:28px}.hero .on3 p{font-size:15px;margin-top:10px}}
+
+/* ---------- اللغتان ---------- */
+.to-ar,[dir=ltr] .to-en{display:none}[dir=ltr] .to-ar{display:inline}
+.top nav .lang{border:1px solid #365a8f;padding:0 12px}.back.lang{width:100%;text-align:start}.back.lang b{font-weight:500}.back.lang+.quit{margin-top:-12px}.back+.back.lang{margin-top:-12px}
+[dir=ltr] .on3 .bg::after{background:linear-gradient(to right,#041536b8,#04153600 52%)}[dir=ltr] .bg::after{background:linear-gradient(to right,rgb(4 13 32/calc(var(--shade)*1.1)),rgb(4 13 32/calc(var(--shade)*.55)))}
+[dir=ltr] select{background-position:right 13px center}[dir=ltr] .hero h2{letter-spacing:-.01em}
+.cr{grid-template-columns:44px minmax(0,1fr) minmax(0,1fr) auto auto}.payr{align-items:start}.payr .x{grid-column:3;grid-row:1}.payr .pn2{grid-column:1}.payr .pi2{grid-column:2}
+@media(max-width:1080px){.back.lang{width:auto;font-size:14px;margin:0!important;border:1px solid #ffffff59}.back.lang+.quit{margin-top:0}}
+@media(max-width:860px) and (min-height:521px){[dir=ltr] .on3 .bg::after{background:linear-gradient(to top,#04153a 32%,#04153a00 62%)}}
+@media(max-width:620px){.cr{grid-template-columns:44px minmax(0,1fr) auto}.cr>[data-cat-en]{grid-column:2/-1}.cr>.dim{grid-column:1/3}.top nav .lang{padding:0 8px}.payr textarea{grid-row:auto}.payr .x{grid-column:2}.payr .pn2,.payr .pi2{grid-column:1/-1}}
+@media(max-width:380px){.top nav .lang{padding:0 5px;min-width:38px}.brand img{width:58px}}
+.nb{white-space:nowrap}
+#admin>aside{background:linear-gradient(#0b49b8c7,#07265cc7),var(--vents) 0 0/70px,linear-gradient(#0b49b8,#07265c);background-blend-mode:normal}
+@media(max-width:480px){[dir=ltr] .top nav{gap:0}[dir=ltr] .top nav a,[dir=ltr] .top nav button{padding:0 7px;gap:5px}[dir=ltr] .top nav b{font-size:13.5px}[dir=ltr] .top .brand img{width:64px}[dir=ltr] .top .wrap{gap:6px}}
+@media(max-width:380px){[dir=ltr] .top nav a,[dir=ltr] .top nav button{padding:0 5px}[dir=ltr] .top nav b{font-size:13px}[dir=ltr] .top .brand img{width:56px}[dir=ltr] .top nav svg{display:none}}

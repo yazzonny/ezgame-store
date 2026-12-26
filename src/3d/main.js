@@ -28,7 +28,7 @@ export function camera(v, w, h) {
   const a = w / h;
   if (v.kind === 'model') { const c = new T.PerspectiveCamera(30, a, .1, 60); c.position.set(0, v.stage ? 1 : .55, (v.stage ? 9.6 : 6.1) * Math.max(1, 1.12 / a)); c.lookAt(0, v.stage ? -.38 : 0, 0); return c; }
   const c = new T.PerspectiveCamera(32, a, 1, 900), d = v.cam[2], wide = a > 1.15, tan = v.half / d / (wide ? Math.min(a, 1.7) * .62 : a * .98); c.fov = Math.min(64, Math.max(27, 2 * Math.atan(tan) * 57.3)); if (wide && a < 1.7) c.fov = Math.min(c.fov, 38);
-  c.setViewOffset(w, h, wide ? w * .2 : 0, wide ? h * .03 : h * .2, w, h); return c;
+  c.setViewOffset(w, h, wide ? w * (document.documentElement.dir === 'ltr' ? -.2 : .2) : 0, wide ? h * .03 : h * .2, w, h); return c;
 }
 function frame(t) {
   const v = cur; if (!v) return; clock = t; v.move?.forEach(f => f(t));
