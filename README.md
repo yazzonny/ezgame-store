@@ -1,6 +1,6 @@
 # EZGAME Store
 
-متجر عربي لبيع فيبوكس وحزم فورتنايت، مع لوحة تحكم للمنتجات والطلبات والأقسام والبنرات. يعمل على Firebase بالخطة المجانية (Spark).
+متجر عربي لبيع فيبوكس وحزم فورتنايت، مع لوحة تحكم للمنتجات والطلبات والأقسام والبنرات، ومشاهد ثلاثية الأبعاد مستوحاة من السعودية. يعمل على Firebase بالخطة المجانية (Spark).
 
 المتجر مستقل وغير تابع لشركة Epic Games.
 
@@ -35,4 +35,5 @@ npx firebase-tools deploy --only hosting,firestore:rules --project PROJECT_ID
 ## الملفات
 - `public/`: الموقع. `firebase.js` ملف مبني، لا تعدله مباشرة.
 - `src/firebase.js`: طبقة الربط. بعد تعديلها: `npm install` ثم `npm run build`.
+- `src/3d/`: المجسمات والمشاهد السعودية (three.js). `npm run build:3d` يبني `public/scene3d.js`، و`npm run bake` يعيد توليد صور `public/3d` ويحتاج Playwright.
 - `firestore.rules`: قواعد الحماية.
