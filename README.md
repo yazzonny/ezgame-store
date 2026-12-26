@@ -12,7 +12,11 @@
 5. من Firestore أنشئ collection باسم `admins`، وداخله مستند يكون **Document ID** فيه هو الـ UID. أضف أي حقل، مثل `on` بقيمة `true`.
 6. من Project settings أضف تطبيق **Web**، وانسخ قيم `firebaseConfig` إلى `public/firebase-config.js`.
 
-## النشر
+## النشر على Vercel
+1. افتح [vercel.com/new](https://vercel.com/new) واختر هذا المستودع، ثم Deploy. الإعدادات محفوظة في `vercel.json`، وكل تحديث على `main` ينشر تلقائيًا.
+2. انسخ محتوى `firestore.rules` إلى Firestore ثم Rules ثم Publish. Vercel لا ينشر القواعد، وأعد النسخ كلما تغيّر الملف.
+
+## أو النشر على Firebase Hosting
 من [Google Cloud Shell](https://shell.cloud.google.com) أو جهازك. معرّف المشروع محفوظ في `.firebaserc`:
 
 ```bash
