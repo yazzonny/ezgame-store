@@ -43,6 +43,7 @@ const D = {
 "فيبوكس":"V-Bucks",
 "حزم":"Bundles",
 "نسخة":"copy",
+"قواعد الحماية غير منشورة. انسخ firestore.rules إلى Firestore ثم Rules واضغط Publish.":"Security rules aren't published. Copy firestore.rules into Firestore > Rules and press Publish.",
 "غير مصنف":"Uncategorised",
 "تراجع":"Undo",
 "لم يُحفظ التغيير. تحقق من الاتصال وصلاحيتك ثم أعد المحاولة.":"Change not saved. Check your connection and access, then try again.",
